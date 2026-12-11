@@ -1,0 +1,4 @@
+Variant,Caltech-101,Oxford-IIIT Pets,CIFAR-10
+No crop (full image),90.89 ± 1.14,87.48 ± 0.36,89.08 ± 0.59
+Class-agnostic Grad-CAM crop,92.25 ± 1.11,88.69 ± 0.66,90.16 ± 0.23
+Class-conditional crop (ours),93.90 ± 1.12,90.49 ± 0.33,91.07 ± 0.58

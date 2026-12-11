@@ -1,0 +1,9 @@
+Method,Accuracy (%),Setting
+MMPR (Wu et al.),89.28,16-shot
+SAFE (Zhu et al.),89.74,16-shot
+OnZeta (Qian et al.),89.32,Online zero-shot
+DALDA (Jung et al.),81.20,1-shot (synthetic)
+CBA-FAPT (Feng et al.),86.77,16-shot
+ProGrad (Zhu et al.),89.00,16-shot
+ProText (Khattak et al.),91.01,16-shot (ImageNet)
+Ours,92.37,10-shot

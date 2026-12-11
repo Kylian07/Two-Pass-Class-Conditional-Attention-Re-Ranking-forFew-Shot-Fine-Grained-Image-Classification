@@ -1,0 +1,10 @@
+Method,Accuracy (%),Setting
+MIFN (Gao et al.),91.30,5-way 5-shot
+MMPR (Wu et al.),93.03,16-shot
+SAFE (Zhu et al.),93.94,16-shot
+OnZeta (Qian et al.),93.83,Online zero-shot
+DALDA (Jung et al.),92.02,1-shot (synthetic)
+CBA-FAPT (Feng et al.),86.77,16-shot
+ProGrad (Zhu et al.),88.30,4-shot
+CRoF (Deng et al.),91.97,10-shot
+Ours,94.18,10-shot

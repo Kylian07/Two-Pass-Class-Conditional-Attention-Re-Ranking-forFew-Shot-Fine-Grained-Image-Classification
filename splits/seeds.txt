@@ -1,0 +1,8 @@
+# Random seeds used for all five-seed experiments (in-protocol baselines,
+# recall, crop-control, and alpha-sensitivity). Reported numbers are the
+# mean +/- standard deviation over these five seeds.
+1234
+42
+2025
+100
+999

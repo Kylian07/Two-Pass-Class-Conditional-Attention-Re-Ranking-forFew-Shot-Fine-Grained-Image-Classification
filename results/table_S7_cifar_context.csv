@@ -1,0 +1,5 @@
+Method,Accuracy (%),Setting
+PAD (Liu et al.),88.90,5-shot
+GLU in VFL (Gu et al.),89.29,Few-shot
+FAD (Shi et al.),80.40,Few-shot
+Ours,91.40,10-shot
